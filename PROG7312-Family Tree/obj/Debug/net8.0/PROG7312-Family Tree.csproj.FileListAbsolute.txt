@@ -1,0 +1,33 @@
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\PROG7312-Family Tree.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\PROG7312-Family Tree.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\PROG7312-Family Tree.AssemblyInfo.cs
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\PROG7312-Family Tree.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\PROG7312-Family Tree.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\PROG7312-Family Tree.RazorAssemblyInfo.cache
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\PROG7312-Family Tree.RazorAssemblyInfo.cs
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\bin\Debug\net8.0\appsettings.json
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\bin\Debug\net8.0\PROG7312-Family Tree.staticwebassets.runtime.json
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\bin\Debug\net8.0\PROG7312-Family Tree.staticwebassets.endpoints.json
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\bin\Debug\net8.0\PROG7312-Family Tree.exe
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\bin\Debug\net8.0\PROG7312-Family Tree.deps.json
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\bin\Debug\net8.0\PROG7312-Family Tree.runtimeconfig.json
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\bin\Debug\net8.0\PROG7312-Family Tree.dll
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\bin\Debug\net8.0\PROG7312-Family Tree.pdb
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\scopedcss\bundle\PROG7312-Family Tree.styles.css
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\scopedcss\projectbundle\PROG7312-Family Tree.bundle.scp.css
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\PROG7312-Family Tree.dll
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\refint\PROG7312-Family Tree.dll
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\PROG7312-Family Tree.pdb
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\PROG7312-Family Tree.genruntimeconfig.cache
+C:\Users\USER\source\repos\PROG7312-Family Tree\PROG7312-Family Tree\obj\Debug\net8.0\ref\PROG7312-Family Tree.dll

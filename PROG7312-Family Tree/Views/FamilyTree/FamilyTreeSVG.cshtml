@@ -1,0 +1,44 @@
+﻿@model PROG7312_Family_Tree.Models.PersonNodeViewModel
+
+<h2>Royal Family Tree (Vertical Layout)</h2>
+
+<svg width="600" height="2000" id="treeSvg">
+    <g transform="translate(50,50)">
+        @functions {
+            int nodeWidth = 140;
+            int nodeHeight = 50;
+            int verticalSpacing = 80;
+            int horizontalSpacing = 40;
+
+            void RenderNode(PersonNodeViewModel node, int x, int y)
+            {
+                // Draw rectangle
+                @:<rect x="@x" y="@y" width="@nodeWidth" height="@nodeHeight" fill="#f0f0f0" stroke="#000" rx="5" ry="5"></rect>
+                @:<text x="@(x + nodeWidth/2)" y="@(y + nodeHeight/2 + 5)" text-anchor="middle">@node.Name</text>
+
+                if (node.Children.Any())
+                {
+                    int currentY = y + nodeHeight + verticalSpacing;
+
+                    foreach (var child in node.Children)
+                    {
+                        // Draw line from parent to child
+                        @:<line x1="@(x + nodeWidth/2)" y1="@(y + nodeHeight)" x2="@(x + nodeWidth/2)" y2="@currentY" stroke="#000"></line>
+
+                        // Render child under parent
+                        RenderNode(child, x, currentY);
+
+                        // Move next child further down
+                        currentY += nodeHeight + verticalSpacing;
+                    }
+                }
+            }
+        }
+
+        @{
+            RenderNode(Model, 0, 0);
+        }
+    </g>
+</svg>
+
+<a href="/FamilyTree/Index"><button>Back to Tree</button></a>

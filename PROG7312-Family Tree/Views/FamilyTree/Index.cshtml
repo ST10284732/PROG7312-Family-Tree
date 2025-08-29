@@ -1,0 +1,61 @@
+﻿@model PROG7312_Family_Tree.Models.PersonNodeViewModel
+@using Microsoft.AspNetCore.Html
+@using PROG7312_Family_Tree.Models
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Royal Family Tree</title>
+    <style>
+        ul {
+            list-style-type: none;
+            margin-left: 20px;
+            padding-left: 20px;
+        }
+
+        li {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <h2>Royal Family Tree</h2>
+    <a href="/FamilyTree/FamilyTreeBFS"><button>Go to BFS Page</button></a>
+    <a href="/FamilyTree/FamilyTreeDFS"><button>Go to DFS Page</button></a>
+
+    @functions {
+        public IHtmlContent RenderTree(PersonNodeViewModel node, string prefix = "", bool isLast = true)
+        {
+            var html = new HtmlContentBuilder();
+
+            // Add branch symbol
+            string branch = prefix.Length == 0 ? "" : (isLast ? "|---> " : "|---> ");
+
+            html.AppendHtml("<li>");
+            html.AppendHtml(branch + node.Name);
+
+            if (node.Children.Any())
+            {
+                html.AppendHtml("<ul>");
+                for (int i = 0; i < node.Children.Count; i++)
+                {
+                    // Determine if the child is the last in its list
+                    bool childIsLast = (i == node.Children.Count - 1);
+                    // Add new prefix for child, keeping vertical line for non-last nodes
+                    string childPrefix = prefix + (isLast ? "     " : "|    ");
+                    html.AppendHtml(RenderTree(node.Children[i], childPrefix, childIsLast));
+                }
+                html.AppendHtml("</ul>");
+            }
+
+            html.AppendHtml("</li>");
+            return html;
+        }
+    }
+
+    <ul>
+        @RenderTree(Model)
+    </ul>
+</body>
+</html>

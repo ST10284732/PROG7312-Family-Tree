@@ -1,0 +1,43 @@
+﻿@model PROG7312_Family_Tree.Models.PersonNodeViewModel
+@using Microsoft.AspNetCore.Html
+
+<h2>Royal Family Tree - DFS Style</h2>
+<a href="/FamilyTree/Index"><button>Back to Tree</button></a>
+
+@functions {
+    public IHtmlContent RenderDFS(PersonNodeViewModel node, int depth = 0, int childIndex = 0)
+    {
+        var html = new HtmlContentBuilder();
+
+        if (depth == 0)
+        {
+            // Root node (Queen)
+            html.AppendHtml($"<div>{node.Name}</div>");
+        }
+        else if (depth == 1)
+        {
+            // First-level children with "Child X" above
+            html.AppendHtml($"<div style='margin-left:{depth * 20}px; font-weight:bold;'>Child {childIndex + 1}</div>");
+            html.AppendHtml($"<div style='margin-left:{depth * 20}px'>&nbsp;&nbsp;-> {node.Name}</div>");
+        }
+        else
+        {
+            // Subsequent generations
+            html.AppendHtml($"<div style='margin-left:{depth * 20}px'>&nbsp;&nbsp;-> {node.Name}</div>");
+        }
+
+        if (node.Children.Any())
+        {
+            for (int i = 0; i < node.Children.Count; i++)
+            {
+                html.AppendHtml(RenderDFS(node.Children[i], depth + 1, i));
+            }
+        }
+
+        return html;
+    }
+}
+
+<div>
+    @RenderDFS(Model)
+</div>

@@ -1,0 +1,54 @@
+﻿@model List<List<string>>
+@using Microsoft.AspNetCore.Html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>BFS Family Tree</title>
+    <style>
+        ul {
+            list-style-type: none;
+            margin-left: 20px;
+            padding-left: 20px;
+        }
+
+        li {
+            margin: 5px 0;
+            font-family: monospace;
+        }
+
+        .level-heading {
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Royal Family Tree - BFS Traversal</h2>
+    <a href="/FamilyTree/Index"><button>Back to Tree</button></a>
+
+    @functions {
+        public Microsoft.AspNetCore.Html.IHtmlContent RenderBFS(List<List<string>> levels)
+        {
+            var html = new Microsoft.AspNetCore.Html.HtmlContentBuilder();
+
+            for (int i = 0; i < levels.Count; i++)
+            {
+                html.AppendHtml($"<div class='level-heading'>Level {i + 1}</div>");
+                html.AppendHtml("<ul>");
+                foreach (var name in levels[i])
+                {
+                    string prefix = "|---> ";
+                    html.AppendHtml($"<li>{prefix}{name}</li>");
+                }
+                html.AppendHtml("</ul>");
+            }
+
+            return html;
+        }
+    }
+
+    @RenderBFS(Model)
+</body>
+</html>
